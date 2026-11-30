@@ -65,7 +65,7 @@ class NaiveBayes:
 
 
 if __name__ == "__main__":
-    X, y, nama = muat_dataset("dataset.csv")
+    X, y, nama = muat_dataset("data/dataset.csv")
     print("Data latih:", len(X), "| Fitur:", nama, "| Kelas:", sorted(set(y)))
 
     for alpha in (0, 1):
